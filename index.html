@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHO CODE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- ICONOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {font-family:'Poppins',sans-serif;margin:0;background:#0f172a;color:white;scroll-behavior:smooth;}
+header {background:#020617;padding:15px;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,0.5);} 
+nav{text-align:center;} 
+nav a{margin:10px;color:#38bdf8;text-decoration:none;font-weight:600;transition:0.3s;} 
+nav a:hover{color:white;}
+
+section{padding:80px 20px;max-width:1100px;margin:auto;} 
+h1,h2{color:#38bdf8;} 
+h1{font-size:3em;}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:15px 0;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+.card:hover{transform:translateY(-5px);}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+.table th,.table td{
+border:1px solid #334155;
+padding:10px;
+text-align:center;
+}
+.table th{
+background:#1e293b;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+.hero p{
+color:#cbd5f5;
+}
+
+/* ICONOS */
+.card i{
+font-size:25px;
+color:#38bdf8;
+margin-bottom:10px;
+display:block;
+}
+
+/* IMAGENES */
+.img-section{
+width:100%;
+border-radius:15px;
+margin-top:25px;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#empresa">Empresa</a>
+<a href="#servicios">Servicios</a>
+<a href="#sociologia">Sociología</a>
+<a href="#etnografia">Etnografía</a>
+<a href="#valores">Valores</a>
+<a href="#porter">Porter</a>
+<a href="#integrantes">Integrantes</a>
+<a href="#conclusiones">Conclusiones</a>
+<a href="#bibliografia">Bibliografía</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h1>BHO CODE</h1>
+
+<div class="card">
+<p>
+<strong>BHO CODE</strong> es una empresa de consultoría tecnológica especializada en el diseño de arquitectura de software, optimización de código y desarrollo de soluciones empresariales escalables.
+</p>
+
+<p>
+Su enfoque está dirigido a organizaciones que requieren sistemas robustos, eficientes y seguros, como bancos, empresas de telecomunicaciones y compañías de logística.
+</p>
+
+<p>
+En un entorno donde la transformación digital es fundamental, la empresa integra no solo conocimientos técnicos, sino también factores sociológicos, organizacionales y estratégicos que influyen directamente en el desempeño empresarial.
+</p>
+
+<p>
+Este proyecto presenta un análisis integral de la empresa, abordando fundamentos sociológicos, estudios etnográficos, valores organizacionales y el modelo de las 5 Fuerzas de Porter.
+</p>
+</div>
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200" class="img-section">
+
+
+<section id="empresa">
+<h2><i class="fas fa-building"></i> Empresa</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3><i class="fas fa-code"></i> Giro</h3>
+<p>
+Empresa de consultoría tecnológica especializada en el diseño de arquitectura de software, optimización de código y desarrollo de soluciones empresariales.
+</p>
+</div>
+
+<div class="card">
+<h3><i class="fas fa-server"></i> Área de operación</h3>
+<p>
+Consultoría tecnológica, diseño de sistemas, desarrollo de software escalable y optimización de soluciones empresariales.
+</p>
+</div>
+
+<div class="card">
+<h3><i class="fas fa-industry"></i> Sector</h3>
+<p>
+Tecnologías de la Información y Consultoría Tecnológica.
+</p>
+</div>
+
+<div class="card">
+<h3><i class="fas fa-users"></i> Clientes objetivo</h3>
+<p>
+Bancos, empresas de logística, telecomunicaciones y corporaciones internacionales.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+<h3><i class="fas fa-bullseye"></i> Misión</h3>
+<p>
+Diseñar y optimizar soluciones tecnológicas escalables y eficientes para empresas, garantizando rendimiento, seguridad y sostenibilidad del software.
+</p>
+
+<h3><i class="fas fa-eye"></i> Visión</h3>
+<p>
+Convertirse en una empresa líder en arquitectura de software empresarial en Latinoamérica, reconocida por su innovación y excelencia técnica.
+</p>
+</div>
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200" class="img-section">
+</section>
+
+<section id="servicios">
+<h2><i class="fas fa-cogs"></i> Servicios</h2>
+<div class="grid">
+<div class="card"><strong>Arquitectura:</strong> Diseño de sistemas escalables.</div>
+<div class="card"><strong>Optimización:</strong> Mejora de rendimiento.</div>
+<div class="card"><strong>Consultoría:</strong> Soluciones estratégicas.</div>
+<div class="card"><strong>Desarrollo:</strong> Software personalizado.</div>
+</div>
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200" class="img-section">
+</section>
+
+<section id="sociologia">
+<h2><i class="fas fa-users"></i> Impacto Sociológico en la Organización</h2>
+
+<div class="card">
+
+<p>
+Los fundamentos sociológicos permiten analizar cómo las relaciones humanas, la estructura organizacional y la cultura influyen directamente en el desempeño de una empresa. Según Robbins y Judge (2017), el comportamiento organizacional es un factor clave para la productividad, la toma de decisiones y el clima laboral.
+</p>
+
+<p>
+En el caso de <strong>BHO CODE</strong>, estos factores sociológicos son determinantes para garantizar el desarrollo eficiente de soluciones tecnológicas, ya que el trabajo depende altamente de la coordinación entre equipos especializados.
+</p>
+
+<p><strong>1. Cultura organizacional</strong></p>
+<p>
+La cultura organizacional está compuesta por valores, creencias y normas compartidas dentro de la empresa. En BHO CODE, se promueve una cultura basada en la innovación, la colaboración y la responsabilidad, lo cual fomenta un ambiente de trabajo positivo y orientado a resultados.
+</p>
+<p>
+<strong>Impacto:</strong> Mejora la motivación, el compromiso del equipo y la calidad del trabajo entregado.
+</p>
+
+<p><strong>2. División del trabajo</strong></p>
+<p>
+La empresa presenta una alta especialización en roles técnicos como desarrolladores backend, frontend, ingenieros DevOps y especialistas en seguridad. Esta división permite que cada miembro se enfoque en tareas específicas según su conocimiento.
+</p>
+<p>
+<strong>Impacto:</strong> Incrementa la eficiencia, reduce errores y mejora el rendimiento general del sistema.
+</p>
+
+<p><strong>3. Estructura organizacional</strong></p>
+<p>
+La estructura jerárquica (CEO, CTO, equipos técnicos) facilita la organización de responsabilidades y la toma de decisiones estratégicas. Esto permite coordinar proyectos complejos de manera ordenada.
+</p>
+<p>
+<strong>Impacto:</strong> Optimiza la gestión del trabajo y mejora la planificación de proyectos.
+</p>
+
+<p><strong>4. Relaciones laborales</strong></p>
+<p>
+Las relaciones entre los miembros del equipo y con los clientes son fundamentales en el desarrollo de proyectos tecnológicos. Una comunicación efectiva reduce conflictos y facilita la resolución de problemas.
+</p>
+<p>
+<strong>Impacto:</strong> Mejora la productividad, la colaboración y la satisfacción del cliente.
+</p>
+
+<p><strong>5. Cambio social y tecnológico</strong></p>
+<p>
+La empresa opera en un entorno altamente dinámico donde la tecnología evoluciona constantemente. La capacidad de adaptación es esencial para mantenerse competitiva.
+</p>
+<p>
+<strong>Impacto:</strong> Permite innovación continua y posicionamiento en el mercado.
+</p>
+
+<p><strong>Conclusión sociológica</strong></p>
+<p>
+El análisis demuestra que el desempeño organizacional no depende únicamente de la tecnología, sino de la interacción entre los individuos, la estructura organizacional y la cultura laboral. En BHO CODE, estos elementos sociológicos son clave para garantizar eficiencia, innovación y crecimiento empresarial.
+</p>
+
+</div>
+</section>
+
+<section id="etnografia">
+<h2><i class="fas fa-binoculars"></i> Estudio Etnográfico</h2>
+
+<div class="card">
+<p>
+El estudio etnográfico se centra en el análisis del comportamiento de los individuos dentro de su entorno laboral mediante la observación directa de sus actividades, interacciones y dinámicas sociales (Hammersley & Atkinson, 2007).
+</p>
+
+<p>
+En el caso de <strong>BHO CODE</strong>, este enfoque permite comprender cómo los equipos de trabajo interactúan en el desarrollo de proyectos tecnológicos, identificando patrones de comunicación, colaboración y toma de decisiones.
+</p>
+
+<p><strong>Aplicación en la empresa:</strong></p>
+
+<p>
+• Se observa una fuerte colaboración entre áreas técnicas como backend, frontend y DevOps, lo que facilita la integración de sistemas complejos.<br>
+• La comunicación constante con los clientes permite adaptar las soluciones tecnológicas a necesidades específicas.<br>
+• El trabajo en equipo y la coordinación entre roles especializados reducen errores y mejoran la eficiencia del desarrollo.
+</p>
+
+<p><strong>Importancia del estudio etnográfico:</strong></p>
+
+<p>
+Este análisis permite identificar fortalezas y áreas de mejora dentro de la organización, optimizando procesos internos y fortaleciendo la cultura laboral. Además, contribuye a mejorar la productividad al alinear el comportamiento del equipo con los objetivos estratégicos de la empresa.
+</p>
+
+<p><strong>Conclusión etnográfica:</strong></p>
+
+<p>
+La observación de las dinámicas reales de trabajo demuestra que la eficiencia organizacional depende en gran medida de la interacción entre los individuos, la comunicación efectiva y la adaptación al entorno laboral.
+</p>
+</div>
+
+</section>
+
+<section id="valores">
+<h2><i class="fas fa-heart"></i> Estudio Axiológico (Valores Organizacionales)</h2>
+
+<div class="card">
+
+<p>
+El estudio axiológico se enfoca en el análisis de los valores que guían el comportamiento dentro de una organización. Estos valores determinan la cultura empresarial, influyen en la toma de decisiones y establecen la forma en que la empresa se relaciona con sus empleados, clientes y entorno.
+</p>
+
+<p>
+En <strong>BHO CODE</strong>, los valores organizacionales son fundamentales para garantizar la calidad del servicio, la ética profesional y el desarrollo sostenible de la empresa en un entorno altamente competitivo.
+</p>
+
+<p><strong>1. Innovación</strong></p>
+<p>
+La innovación es esencial en el sector tecnológico, ya que permite a la empresa adaptarse a los cambios constantes del entorno digital. En BHO CODE, este valor impulsa la búsqueda de soluciones modernas y eficientes.
+</p>
+<p>
+<strong>Impacto:</strong> Mantiene a la empresa competitiva y permite ofrecer servicios actualizados y de alto nivel.
+</p>
+
+<p><strong>2. Calidad</strong></p>
+<p>
+La calidad se refleja en el desarrollo de software seguro, eficiente y confiable. Este valor asegura que los productos entregados cumplan con estándares técnicos elevados.
+</p>
+<p>
+<strong>Impacto:</strong> Incrementa la satisfacción del cliente y fortalece la reputación empresarial.
+</p>
+
+<p><strong>3. Responsabilidad</strong></p>
+<p>
+Implica el cumplimiento de compromisos, plazos y normas éticas en cada proyecto. La responsabilidad garantiza que la empresa actúe de manera profesional en todas sus actividades.
+</p>
+<p>
+<strong>Impacto:</strong> Genera confianza tanto en clientes como en colaboradores.
+</p>
+
+<p><strong>4. Colaboración</strong></p>
+<p>
+El trabajo en equipo es fundamental en el desarrollo de soluciones tecnológicas complejas. La colaboración permite integrar conocimientos de diferentes áreas para lograr mejores resultados.
+</p>
+<p>
+<strong>Impacto:</strong> Mejora la eficiencia, reduce errores y fortalece el ambiente laboral.
+</p>
+
+<p><strong>5. Transparencia</strong></p>
+<p>
+Se basa en la comunicación clara y honesta tanto dentro de la organización como con los clientes. Este valor facilita la confianza y evita malentendidos en los procesos.
+</p>
+<p>
+<strong>Impacto:</strong> Fortalece la relación con los clientes y mejora la credibilidad de la empresa.
+</p>
+
+<p><strong>Conclusión axiológica</strong></p>
+<p>
+Los valores organizacionales en BHO CODE no solo definen su identidad, sino que también influyen directamente en su desempeño. La correcta aplicación de estos valores permite construir una cultura empresarial sólida, mejorar la calidad del servicio y generar relaciones de confianza a largo plazo.
+</p>
+
+</div>
+
+</section>
+
+<section id="porter">
+<h2><i class="fas fa-chart-bar"></i> 5 Fuerzas de Porter</h2>
+
+<p><strong>Representación visual del impacto de las fuerzas en la empresa.</strong></p>
+
+<canvas id="porterChart"></canvas>
+
+<table class="table">
+<tr><th>Fuerza</th><th>Nivel</th><th>Justificación</th></tr>
+<tr><td>Rivalidad</td><td>Alta</td><td>Alta competencia obliga a diferenciarse.</td></tr>
+<tr><td>Nuevos competidores</td><td>Media</td><td>Entrada fácil pero con barreras técnicas.</td></tr>
+<tr><td>Clientes</td><td>Alta</td><td>Exigen calidad y condiciones.</td></tr>
+<tr><td>Proveedores</td><td>Alta</td><td>Talento escaso y demandado.</td></tr>
+<tr><td>Sustitutos</td><td>Media</td><td>Existen alternativas.</td></tr>
+</table>
+
+<div class="card">
+<h3>Estrategias derivadas del análisis de Porter</h3>
+<p><strong>Diferenciación:</strong> Especialización técnica.</p>
+<p><strong>Relación con clientes:</strong> Confianza y soporte continuo.</p>
+<p><strong>Gestión del talento:</strong> Capacitación y retención.</p>
+<p><strong>Innovación:</strong> Adaptación constante.</p>
+</div>
+
+</section>
+
+<section id="integrantes">
+<h2><i class="fas fa-users"></i> Integrantes</h2>
+<div class="card">
+<p>Brayan Madain Hernandez Gonzalez</p>
+<p>Hector Javier Molina Espinoza</p>
+<p>Oscar Ulises Gonzalez Mazariegos</p>
+</div>
+</section>
+
+<section id="conclusiones">
+<h2><i class="fas fa-comments"></i> Conclusiones Individuales</h2>
+
+<div class="grid">
+<div class="card">
+<p><strong>Brayan Madain Hernandez Gonzalez:</strong><br>
+Este proyecto permitió comprender que el éxito de una empresa no depende únicamente de la tecnología, sino de la correcta integración de factores humanos, organizacionales y estratégicos.</p>
+</div>
+
+<div class="card">
+<p><strong>Hector Javier Molina Espinoza:</strong><br>
+El análisis sociológico y el modelo de Porter evidencian que tanto el entorno competitivo como la estructura interna influyen directamente en la eficiencia empresarial.</p>
+</div>
+
+<div class="card">
+<p><strong>Oscar Ulises Gonzalez Mazariegos:</strong><br>
+Los valores organizacionales y la interacción entre equipos son fundamentales para el desempeño, ya que generan confianza y fortalecen la cultura empresarial.</p>
+</div>
+</div>
+
+<div class="card">
+<p><strong>Conclusión general:</strong><br>
+El desempeño organizacional es el resultado de la interacción entre factores sociales, tecnológicos y estratégicos. La integración de la sociología organizacional, el análisis etnográfico, la axiología y el modelo de Porter permite comprender que el éxito empresarial depende tanto de la gestión del talento humano como de la capacidad de adaptación al entorno competitivo.</p>
+</div>
+
+</section>
+
+<section id="bibliografia">
+<h2><i class="fas fa-book"></i> Bibliografía (APA 7)</h2>
+<div class="card">
+<p>Robbins, S. P., & Judge, T. A. (2017).</p>
+<p>Chiavenato, I. (2009).</p>
+<p>Hammersley, M., & Atkinson, P. (2007).</p>
+<p>Porter, M. E. (2008).</p>
+</div>
+</section>
+
+<footer>
+<p>BHO CODE © 2026</p>
+</footer>
+
+<script>
+new Chart(document.getElementById('porterChart'), {
+ type: 'bar',
+ data: {
+  labels: ['Rivalidad','Nuevos','Clientes','Proveedores','Sustitutos'],
+  datasets: [{
+   label: 'Nivel de impacto',
+   data: [5,3,5,5,3]
+  }]
+ }
+});
+</script>
+
+</body>
+</html>
